@@ -11,7 +11,7 @@ using ReactiveUI.Primitives.Reactive.Disposables;
 namespace ReactiveMvvm.Tests;
 
 /// <summary>Verifies that subscriptions are handed to the container that owns them.</summary>
-public sealed class DisposableExtensionsTests
+public sealed partial class DisposableExtensionsTests
 {
     /// <summary>Checks that a System.Reactive container disposes the subscription it was given.</summary>
     /// <returns>A task representing the test.</returns>
