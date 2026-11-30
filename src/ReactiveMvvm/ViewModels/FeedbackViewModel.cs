@@ -4,6 +4,7 @@
 
 using System;
 using System.Diagnostics;
+using System.Globalization;
 using System.Reactive;
 using System.Reactive.Disposables;
 using System.Reactive.Linq;
@@ -99,7 +100,7 @@ public sealed partial class FeedbackViewModel : ReactiveObject, IActivatableView
         _subscriptions.Add(Submit);
 
         this.WhenActivated(dispose => dispose(
-            clock.Tick.Select(static second => $"{second}s")
+            clock.Tick.Select(static second => string.Create(CultureInfo.InvariantCulture, $"{second}s")) // Culture-specific negative signs and direction marks would change the text.
                 .ObserveOn(RxSchedulers.MainThreadScheduler)
                 .Subscribe(elapsed => Elapsed = elapsed)));
     }
