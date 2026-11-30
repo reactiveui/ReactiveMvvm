@@ -7,7 +7,7 @@
     <IsTestProject>$(MSBuildProjectName.EndsWith('Tests'))</IsTestProject>
     <Authors>ReactiveUI and Contributors</Authors>
     <Company>ReactiveUI</Company>
-    <Copyright>Copyright (c) 2019-2026 ReactiveUI and Contributors</Copyright>
+    <Copyright>Copyright (c) ReactiveUI and Contributors</Copyright>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
     <AnalysisLevel>latest</AnalysisLevel>
