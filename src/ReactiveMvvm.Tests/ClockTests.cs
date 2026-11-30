@@ -11,7 +11,7 @@ using ReactiveUI.Testing;
 namespace ReactiveMvvm.Tests;
 
 /// <summary>Verifies clock ticks using independently controlled virtual time.</summary>
-public sealed class ClockTests
+public sealed partial class ClockTests
 {
     /// <summary>Virtual scheduler milliseconds in one second.</summary>
     private const int MillisecondsPerSecond = 1000;
