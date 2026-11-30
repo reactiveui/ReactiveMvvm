@@ -14,7 +14,7 @@ namespace ReactiveMvvm.Tests;
 /// <summary>Verifies feedback validation, submission and activation.</summary>
 [NotInParallel]
 [TestExecutor<ReactiveMvvmTestExecutor>]
-public sealed class FeedbackViewModelTests
+public sealed partial class FeedbackViewModelTests
 {
     /// <summary>Valid feedback message.</summary>
     private const string FeedbackMessage = "Message!";
