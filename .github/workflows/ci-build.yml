@@ -29,8 +29,11 @@ jobs:
     name: MAUI ${{ matrix.framework }}-${{ matrix.platform.target }}
     runs-on: ${{ matrix.framework == 'net10.0' && matrix.platform.os == 'xcode-27' && 'macos-26' || matrix.platform.os }}
     env:
-      # Match the Apple SDKs bundled with the latest .NET 11 workload.
-      DEVELOPER_DIR: ${{ matrix.platform.os == 'xcode-27' && (matrix.framework == 'net10.0' && '/Applications/Xcode_26.0.1.app/Contents/Developer' || '/Applications/Xcode_27.2.app/Contents/Developer') || '' }}
+      # .NET 11 uses the Xcode its workload targets. The net10 workload targets iOS 26.0, but the macos-26 image
+      # ships no iOS 26.0 simulator runtime, so net10 builds with Xcode 26.2, whose runtime is preinstalled.
+      DEVELOPER_DIR: ${{ matrix.platform.os == 'xcode-27' && (matrix.framework == 'net10.0' && '/Applications/Xcode_26.2.app/Contents/Developer' || '/Applications/Xcode_27.2.app/Contents/Developer') || '' }}
+      # Lets the net10 workload build with the newer Xcode above.
+      NET10_XCODE_ARGUMENTS: ${{ matrix.framework == 'net10.0' && matrix.platform.os == 'xcode-27' && '-p:ValidateXcodeVersion=false' || '' }}
     strategy:
       fail-fast: false
       matrix:
@@ -58,12 +61,9 @@ jobs:
           solution-file: ReactiveMvvm.Maui/ReactiveMvvm.Maui.csproj
           install-workloads: 'true'
           stamp-version: 'false'
-      - name: Install the iOS 26.0 simulator runtime
-        if: matrix.framework == 'net10.0' && matrix.platform.target == 'ios'
-        run: xcodebuild -downloadPlatform iOS -buildVersion 26.0 -architectureVariant arm64
       - name: Build
         working-directory: src
-        run: dotnet build ReactiveMvvm.Maui/ReactiveMvvm.Maui.csproj --configuration Release --framework ${{ matrix.framework }}-${{ matrix.platform.target }} ${{ matrix.platform.arguments }}
+        run: dotnet build ReactiveMvvm.Maui/ReactiveMvvm.Maui.csproj --configuration Release --framework ${{ matrix.framework }}-${{ matrix.platform.target }} ${{ matrix.platform.arguments }} $NET10_XCODE_ARGUMENTS
 
   # The branch ruleset requires only this check. It waits for every other job and fails when any of them
   # failed or was cancelled, so skipped jobs and matrix legs count correctly and a new job needs no ruleset change.
