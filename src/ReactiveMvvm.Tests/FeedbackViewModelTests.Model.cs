@@ -43,7 +43,7 @@ public sealed partial class FeedbackViewModelTests
     /// <summary>Generates text with blanks, Unicode whitespace, zero-width characters and lone surrogates.</summary>
     private static readonly Gen<string> HostileText = Gen.OneOf(
         Gen.String,
-        Gen.String[" \t\r\n  　​"],
+        Gen.String[" \t\r\n\u00A0\u2003\u3000\u200B"],
         Gen.String["a𐀀\uDC00\uD800 "],
         Gen.Const(string.Empty));
 
