@@ -22,7 +22,7 @@
     <PackageVersion Include="SecuritySharp.Analyzers" Version="5.2.0" />
     <PackageVersion Include="StyleSharp.Analyzers" Version="5.2.0" />
     <PackageVersion Include="TUnit" Version="1.90.0" />
-    <PackageVersion Include="Terminal.Gui" Version="2.6.1-develop.10" />
+    <PackageVersion Include="Terminal.Gui" Version="2.6.1-develop.24" />
   </ItemGroup>
   <Choose>
     <When Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net11.0'))">
