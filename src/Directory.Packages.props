@@ -9,7 +9,7 @@
     <PackageVersion Include="Avalonia.Themes.Fluent" Version="12.2.1" />
     <PackageVersion Include="CsCheck" Version="5.0.2" />
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
-    <PackageVersion Include="PerformanceSharp.Analyzers" Version="5.2.0" />
+    <PackageVersion Include="PerformanceSharp.Analyzers" Version="5.3.1" />
     <PackageVersion Include="PublicApiSharp.Analyzers" Version="2.2.0" />
     <PackageVersion Include="ReactiveUI.Avalonia.Reactive" Version="12.1.9" />
     <PackageVersion Include="ReactiveUI.Blazor.Reactive" Version="28.1.0" />
@@ -19,8 +19,8 @@
     <PackageVersion Include="ReactiveUI.Testing.Reactive" Version="28.1.0" />
     <PackageVersion Include="ReactiveUI.Winforms.Reactive" Version="28.1.0" />
     <PackageVersion Include="ReactiveUI.Wpf.Reactive" Version="28.1.0" />
-    <PackageVersion Include="SecuritySharp.Analyzers" Version="5.2.0" />
-    <PackageVersion Include="StyleSharp.Analyzers" Version="5.2.0" />
+    <PackageVersion Include="SecuritySharp.Analyzers" Version="5.3.1" />
+    <PackageVersion Include="StyleSharp.Analyzers" Version="5.3.1" />
     <PackageVersion Include="TUnit" Version="1.90.2" />
     <PackageVersion Include="Terminal.Gui" Version="2.6.1-develop.29" />
   </ItemGroup>
