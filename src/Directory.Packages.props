@@ -31,7 +31,7 @@
         <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.0" />
         <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="11.0.0" />
         <PackageVersion Include="Microsoft.Extensions.Logging.Debug" Version="11.0.0" />
-        <PackageVersion Include="Microsoft.Maui.Controls" Version="11.0.10" />
+        <PackageVersion Include="Microsoft.Maui.Controls" Version="11.0.20" />
       </ItemGroup>
     </When>
     <When Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net10.0'))">
