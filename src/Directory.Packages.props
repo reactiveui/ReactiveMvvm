@@ -30,7 +30,7 @@
         <PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="11.0.0" />
         <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.0" />
         <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="11.0.0" />
-        <PackageVersion Include="Microsoft.Extensions.Logging.Debug" Version="11.0.0" />
+        <PackageVersion Include="Microsoft.Extensions.Logging.Debug" Version="11.0.1" />
         <PackageVersion Include="Microsoft.Maui.Controls" Version="11.0.10" />
       </ItemGroup>
     </When>
@@ -39,7 +39,7 @@
         <PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="10.0.15" />
         <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.15" />
         <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="10.0.15" />
-        <PackageVersion Include="Microsoft.Extensions.Logging.Debug" Version="10.0.15" />
+        <PackageVersion Include="Microsoft.Extensions.Logging.Debug" Version="10.0.16" />
         <PackageVersion Include="Microsoft.Maui.Controls" Version="10.0.130" />
       </ItemGroup>
     </When>
