@@ -9,7 +9,7 @@
     <PackageVersion Include="Avalonia.Themes.Fluent" Version="12.2.1" />
     <PackageVersion Include="CsCheck" Version="5.0.2" />
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
-    <PackageVersion Include="PerformanceSharp.Analyzers" Version="5.5.4" />
+    <PackageVersion Include="PerformanceSharp.Analyzers" Version="5.6.1" />
     <PackageVersion Include="PublicApiSharp.Analyzers" Version="2.2.0" />
     <PackageVersion Include="ReactiveUI.Avalonia.Reactive" Version="12.1.9" />
     <PackageVersion Include="ReactiveUI.Blazor.Reactive" Version="28.1.0" />
@@ -19,27 +19,29 @@
     <PackageVersion Include="ReactiveUI.Testing.Reactive" Version="28.1.0" />
     <PackageVersion Include="ReactiveUI.Winforms.Reactive" Version="28.1.0" />
     <PackageVersion Include="ReactiveUI.Wpf.Reactive" Version="28.1.0" />
-    <PackageVersion Include="SecuritySharp.Analyzers" Version="5.5.4" />
-    <PackageVersion Include="StyleSharp.Analyzers" Version="5.5.4" />
+    <PackageVersion Include="SecuritySharp.Analyzers" Version="5.6.1" />
+    <PackageVersion Include="StyleSharp.Analyzers" Version="5.6.1" />
     <PackageVersion Include="TUnit" Version="1.90.6" />
     <PackageVersion Include="Terminal.Gui" Version="2.6.1-develop.35" />
   </ItemGroup>
   <Choose>
     <When Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net11.0'))">
       <ItemGroup>
-        <PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="11.0.0" />
-        <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.0" />
-        <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="11.0.0" />
-        <PackageVersion Include="Microsoft.Extensions.Logging.Debug" Version="11.0.0" />
-        <PackageVersion Include="Microsoft.Maui.Controls" Version="11.0.10" />
+        <PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="11.0.1" />
+        <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.1" />
+        <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="11.0.1" />
+        <PackageVersion Include="Microsoft.Extensions.Logging.Debug" Version="11.0.1" />
+        <PackageVersion Include="Microsoft.Maui.Controls" Version="11.0.20" />
       </ItemGroup>
     </When>
     <When Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net10.0'))">
       <ItemGroup>
-        <PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="10.0.15" />
-        <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.15" />
-        <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="10.0.15" />
-        <PackageVersion Include="Microsoft.Extensions.Logging.Debug" Version="10.0.15" />
+        <PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="10.0.16" />
+        <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.16" />
+        <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="10.0.16" />
+        <PackageVersion Include="Microsoft.Extensions.Logging.Debug" Version="10.0.16" />
+        <!-- Terminal.Gui pulls Microsoft.Extensions.Configuration.Json 11.0.0 on net10.0, which needs System.Text.Json 11.x; pin the patched release for GHSA-jhxf-6qff-p2jg and GHSA-mr7c-36pq-2g89. -->
+        <PackageVersion Include="System.Text.Json" Version="11.0.1" />
         <PackageVersion Include="Microsoft.Maui.Controls" Version="10.0.130" />
       </ItemGroup>
     </When>
