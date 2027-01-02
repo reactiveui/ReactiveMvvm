@@ -1,7 +1,5 @@
 > [!WARNING]
-> **ReactiveMvvm is moving.** It is becoming an example in [ReactiveUI](https://github.com/reactiveui/ReactiveUI), and that repository is where it will be maintained.
->
-> This repository is archived and read-only. Go to [reactiveui/ReactiveUI](https://github.com/reactiveui/ReactiveUI) for the current code, issues and pull requests.
+> **This repository is archived.** ReactiveMvvm is an example in the main [ReactiveUI](https://github.com/reactiveui/ReactiveUI) repository. Go there for the code, issues and pull requests.
 
 <div align="center">
 
